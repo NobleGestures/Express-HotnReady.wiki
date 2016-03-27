@@ -11,19 +11,19 @@ Demo Here :
 ///////////////5 easy steps to running your server via CLI with 4 terminals
 
 //App Home:  
-       ``` cd app```
+       ```cd app```
         
 //App Home:  
-      ```  npm install```
+      ``` npm install```
 
 //New Terminal: 
-       ``` mongodb --smallfiles```
+       ```mongodb --smallfiles```
     
 //New Terminal: 
-       ``` mongo use mmdatabase```
+       ```mongo use mmdatabase```
     
 //New Terminal: 
-      ```  nodemon```
+      ```nodemon```
 
 // launched app instance
 
@@ -33,22 +33,22 @@ Demo Here :
 
     //View database into mongo collections
 	//New Terminal 
-```        mongo ```
-  ```      show dbs```
+```mongo ```
+  ```show dbs```
 
 	//Insert data into mongo collections
 	//New Terminal 
-```        mongo use mmdatabase```
-```	    db.modelflows.insert({title: 'We are HotnReady!'})```
+```mongo use mmdatabase```
+```db.modelflows.insert({title: 'We are HotnReady!'})```
 	    
 	//View collections
 	//New Terminal 
-```        mongo use mmdatabase```
-```        show collections```
-```        db.modelflows.find().pretty()```
+        ```mongo use mmdatabase```
+        ```show collections```
+        ```db.modelflows.find().pretty()```
 	
 	//verify or Kill mongod processes
-	 ```   ps ax | grep mongod```
+	 ```ps ax | grep mongod```
     	```pkill -9 mongod```
     	
     //If port 8080 in use 
