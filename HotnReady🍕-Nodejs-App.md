@@ -1,9 +1,13 @@
-**# Welcome to a Hot n Ready🍕 Nodejs App**
-
 This is a express server with a simple configuration. 
+
 The Recipe:
 
-Node Express Jade Socketio Mongoose Nodemon 
+* Node 
+* Express 
+* Jade 
+* Socketio 
+* Mongoose 
+* Nodemon 
 
 Demo Here : 
 
@@ -11,20 +15,19 @@ Demo Here :
 ///////////////5 easy steps to running your server via CLI with 4 terminals
 
 //App Home  
-    cd app
+   ` cd app`
 
 //New Terminal 
-    mongodb --smallfiles
+    `mongodb --smallfiles`
     
 //New Terminal 
-    mongo use mmdatabase
+    `mongo use mmdatabase`
     
 //New Terminal 
-    nodemon
+    `nodemon`
 
 // launched app instance
-    click on the green run button or "right click app.js" then click "Run"
-    Click link(Your code is running at https://..) to viw in broweser
+    
 
 ///////////////Resources 
 
