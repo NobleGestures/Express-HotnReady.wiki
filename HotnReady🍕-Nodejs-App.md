@@ -2,6 +2,8 @@
 
 ![]([IMG]http://i65.tinypic.com/2dgn9xh.png[/IMG])
 
+![](http://i65.tinypic.com/2dgn9xh.png)
+
 ## This is a express server with a simple configuration. 
 
 **The Recipe:**
