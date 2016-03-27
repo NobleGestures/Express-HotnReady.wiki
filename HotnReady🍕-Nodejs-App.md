@@ -1,6 +1,4 @@
-![](<a href="http://tinypic.com?ref=2dgn9xh" target="_blank"><img src="http://i65.tinypic.com/2dgn9xh.png" border="0" alt="Image and video hosting by TinyPic"></a>)
-
-![]([IMG]http://i65.tinypic.com/2dgn9xh.png[/IMG])
+http://i64.tinypic.com/34q8lk8.png
 
 ![](http://i65.tinypic.com/2dgn9xh.png)
 
