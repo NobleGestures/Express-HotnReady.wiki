@@ -1,6 +1,6 @@
-This is a express server with a simple configuration. 
+## This is a express server with a simple configuration. 
 
-### The Recipe:
+# The Recipe:
 
 * Node 
 * Express 
@@ -9,10 +9,10 @@ This is a express server with a simple configuration.
 * Mongoose 
 * Nodemon 
 
-### Demo Here : 
+# Demo Here : 
 
 
-### ///////////////5 easy steps to running your server via CLI with 4 terminals
+# ///////////////5 easy steps to running your server via CLI with 4 terminals
 
 //App Home  
    ` cd app`
@@ -29,7 +29,7 @@ This is a express server with a simple configuration.
 // launched app instance
     
 
-///////////////Helpful Commands
+# ///////////////Helpful Commands
 
 
     //View database into mongo collections
